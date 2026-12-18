@@ -1,0 +1,17 @@
+{
+  "name": "uncensored-video-generation-api-examples",
+  "private": true,
+  "description": "Text-to-video and image-to-video with eroq Motion One and eroq Motion Phone through the eroq API (https://eroq.ai/docs/video), with Node's built-in fetch. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "video": "node video.mjs",
+    "prices": "node prices.mjs",
+    "webhooks": "node webhooks.mjs",
+    "receiver": "node webhook-receiver.mjs",
+    "check": "node --check video.mjs && node --check prices.mjs && node --check webhooks.mjs && node --check webhook-receiver.mjs"
+  }
+}
